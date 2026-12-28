@@ -1,4 +1,4 @@
-transformers[sentencepiece,optuna]==4.20.0
+transformers[sentencepiece,optuna]==5.25.0
 torch==1.11
 scikit-learn
 typer
